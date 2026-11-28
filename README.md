@@ -12,6 +12,8 @@
 | Claude Code | [claude-code/README.md](claude-code/README.md) | [claude-code/plugins.json](claude-code/plugins.json)：18 个安装记录 | 33 个 |
 | Codex | [codex/README.md](codex/README.md) | [codex/plugins.json](codex/plugins.json)：16 个开发与日常插件记录 | 33 个 |
 
+跨宿主共用的个人全局指令放在 [global/](global/README.md)，四个宿主位置是它的硬链接。
+
 Ponytail 全套六个 skills、grill-me / grilling、技术教程、写作和日常提示词都保留。Pi 专用插件和 Next.js / Supabase 等技术栈能力也可以收录，不要求每个能力支持所有宿主。飞书、业务项目资料、账户凭据与会话历史不在同步范围。
 
 ## 项目结构
@@ -33,6 +35,7 @@ agent-toolbox/
 │   ├── plugins.json
 │   └── skills/
 ├── .claude-plugin/marketplace.json
+├── global/                 # 跨宿主共用的全局 AGENTS.md
 ├── prompts/
 ├── agents-learning/
 ├── plugins/                # 参考目录、完整性检查与历史记录
